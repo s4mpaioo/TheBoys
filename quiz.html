@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Qual Supe Você Seria? — Vought International</title>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800;900&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="quiz.css" />
+</head>
+
+<body>
+
+  <div class="area-progresso">
+
+    <div class="meta-progresso">
+      <span class="rotulo-progresso">Progresso da Avaliação</span>
+      <span class="contagem-progresso" id="progressText">0/10</span>
+    </div>
+
+    <div class="trilha-barra">
+      <div class="preenchimento-barra" id="progressFill"></div>
+    </div>
+
+  </div>
+
+  <main>
+
+    <div class="bloco-titulo">
+      <h1>QUAL PERSONAGEM DE <span class="destaque">THE BOYS</span> VOCÊ SERIA?</h1>
+      <p class="subtitulo">Avaliação Confidencial de Aptidão — Composto V &amp; Além</p>
+    </div>
+
+    <form id="formularioQuiz">
+
+      <div class="cartao-pergunta">
+        <p class="categoria-pergunta">Motivação</p>
+        <div class="corpo-pergunta">
+          <p class="texto-pergunta">O que te faz levantar da cama de manhã?</p>
+          <span class="numero-pergunta">01</span>
+        </div>
+        <div class="grade-opcoes">
+          <label class="opcao"><input type="radio" name="q1" value="0"><span class="opcao-letra">A</span><span class="opcao-texto">Um objetivo específico que ainda não terminei.</span></label>
+          <label class="opcao"><input type="radio" name="q1" value="1"><span class="opcao-letra">B</span><span class="opcao-texto">As pessoas que eu amo e não quero decepcionar.</span></label>
+          <label class="opcao"><input type="radio" name="q1" value="2"><span class="opcao-letra">C</span><span class="opcao-texto">A sensação de que sou superior e o mundo precisa saber disso.</span></label>
+        </div>
+      </div>
+
+      <br><br><br><br><br><br><br><br>
+
+      <div class="cartao-pergunta">
+        <p class="categoria-pergunta">Traição</p>
+        <div class="corpo-pergunta">
+          <p class="texto-pergunta">Alguém te trai de forma brutal e irreversível. Sua reação mais honesta é:</p>
+          <span class="numero-pergunta">02</span>
+        </div>
+        <div class="grade-opcoes">
+          <label class="opcao"><input type="radio" name="q2" value="0"><span class="opcao-letra">A</span><span class="opcao-texto">Elimino qualquer rastro dessa pessoa da minha vida — e talvez da existência.</span></label>
+          <label class="opcao"><input type="radio" name="q2" value="1"><span class="opcao-letra">B</span><span class="opcao-texto">Planejo minha vingança com calma. Não tenho pressa. Tenho memória.</span></label>
+          <label class="opcao"><input type="radio" name="q2" value="2"><span class="opcao-letra">C</span><span class="opcao-texto">Fico destruído, mas eventualmente canalizo isso em algo construtivo.</span></label>
+        </div>
+      </div>
+
+      <br><br><br><br><br><br><br><br>
+      
+      <div class="cartao-pergunta">
+        <p class="categoria-pergunta">Poder</p>
+        <div class="corpo-pergunta">
+          <p class="texto-pergunta">Você está numa posição de poder. Como você a usa?</p>
+          <span class="numero-pergunta">03</span>
+        </div>
+        <div class="grade-opcoes">
+          <label class="opcao"><input type="radio" name="q3" value="0"><span class="opcao-letra">A</span><span class="opcao-texto">Uso para ajudar e mudar injustiças.</span></label>
+          <label class="opcao"><input type="radio" name="q3" value="1"><span class="opcao-letra">B</span><span class="opcao-texto">Uso como ferramenta para atingir meu objetivo.</span></label>
+          <label class="opcao"><input type="radio" name="q3" value="2"><span class="opcao-letra">C</span><span class="opcao-texto">Uso para garantir obediência total.</span></label>
+        </div>
+      </div>
+
+      <br><br><br><br><br><br><br><br>
+
+      <div class="cartao-pergunta">
+        <p class="categoria-pergunta">Regras</p>
+        <div class="corpo-pergunta">
+          <p class="texto-pergunta">Qual frase resume melhor sua relação com regras?</p>
+          <span class="numero-pergunta">04</span>
+        </div>
+        <div class="grade-opcoes">
+          <label class="opcao"><input type="radio" name="q4" value="0"><span class="opcao-letra">A</span><span class="opcao-texto">Quebro regras o tempo todo, mas tenho um código próprio que nunca quebro.</span></label>
+          <label class="opcao"><input type="radio" name="q4" value="1"><span class="opcao-letra">B</span><span class="opcao-texto">Regras existem para quem precisa delas. Eu não preciso.</span></label>
+          <label class="opcao"><input type="radio" name="q4" value="2"><span class="opcao-letra">C</span><span class="opcao-texto">As regras são o campo de batalha — você as usa ou te usam.</span></label>
+        </div>
+      </div>
+
+      <br><br><br><br><br><br><br><br>
+
+      <div class="cartao-pergunta">
+        <p class="categoria-pergunta">Responsabilidade</p>
+        <div class="corpo-pergunta">
+          <p class="texto-pergunta">Como você lida com pessoas que dependem de você?</p>
+          <span class="numero-pergunta">05</span>
+        </div>
+        <div class="grade-opcoes">
+          <label class="opcao"><input type="radio" name="q5" value="0"><span class="opcao-letra">A</span><span class="opcao-texto">Assumo a responsabilidade mesmo sendo difícil.</span></label>
+          <label class="opcao"><input type="radio" name="q5" value="1"><span class="opcao-letra">B</span><span class="opcao-texto">Protejo os meus, custe o que custar.</span></label>
+          <label class="opcao"><input type="radio" name="q5" value="2"><span class="opcao-letra">C</span><span class="opcao-texto">Uso a dependência das pessoas a meu favor.</span></label>
+        </div>
+      </div>
+
+      <br><br><br><br><br><br><br><br>
+
+      <div class="cartao-pergunta">
+        <p class="categoria-pergunta">Missão</p>
+        <div class="corpo-pergunta">
+          <p class="texto-pergunta">Sua causa ficou mais complicada. O que faz?</p>
+          <span class="numero-pergunta">06</span>
+        </div>
+        <div class="grade-opcoes">
+          <label class="opcao"><input type="radio" name="q6" value="0"><span class="opcao-letra">A</span><span class="opcao-texto">Paro e repenso se ainda estou fazendo o certo.</span></label>
+          <label class="opcao"><input type="radio" name="q6" value="1"><span class="opcao-letra">B</span><span class="opcao-texto">Continuo, não importa o custo.</span></label>
+          <label class="opcao"><input type="radio" name="q6" value="2"><span class="opcao-letra">C</span><span class="opcao-texto">Nada muda. Eu decido o que importa.</span></label>
+        </div>
+      </div>
+
+      <br><br><br><br><br><br><br><br>
+
+      <div class="cartao-pergunta">
+        <p class="categoria-pergunta">Fraqueza</p>
+        <div class="corpo-pergunta">
+          <p class="texto-pergunta">Qual sua maior fraqueza?</p>
+          <span class="numero-pergunta">07</span>
+        </div>
+        <div class="grade-opcoes">
+          <label class="opcao"><input type="radio" name="q7" value="0"><span class="opcao-letra">A</span><span class="opcao-texto">Tenho medo de não ser suficiente.</span></label>
+          <label class="opcao"><input type="radio" name="q7" value="1"><span class="opcao-letra">B</span><span class="opcao-texto">Sacrifico tudo pelo objetivo.</span></label>
+          <label class="opcao"><input type="radio" name="q7" value="2"><span class="opcao-letra">C</span><span class="opcao-texto">Preciso desesperadamente de aprovação.</span></label>
+        </div>
+      </div>
+
+      <br><br><br><br><br><br><br><br>
+
+      <div class="cartao-pergunta">
+        <p class="categoria-pergunta">Verdade</p>
+        <div class="corpo-pergunta">
+          <p class="texto-pergunta">Como age quando ninguém está olhando?</p>
+          <span class="numero-pergunta">08</span>
+        </div>
+        <div class="grade-opcoes">
+          <label class="opcao"><input type="radio" name="q8" value="0"><span class="opcao-letra">A</span><span class="opcao-texto">Continuo tentando fazer o certo.</span></label>
+          <label class="opcao"><input type="radio" name="q8" value="1"><span class="opcao-letra">B</span><span class="opcao-texto">Sou mais frio e direto.</span></label>
+          <label class="opcao"><input type="radio" name="q8" value="2"><span class="opcao-letra">C</span><span class="opcao-texto">Mostro quem realmente manda.</span></label>
+        </div>
+      </div>
+
+      <br><br><br><br><br><br><br><br>
+
+      <div class="cartao-pergunta">
+        <p class="categoria-pergunta">Heróis</p>
+        <div class="corpo-pergunta">
+          <p class="texto-pergunta">O que você acha de heróis?</p>
+          <span class="numero-pergunta">09</span>
+        </div>
+        <div class="grade-opcoes">
+          <label class="opcao"><input type="radio" name="q9" value="0"><span class="opcao-letra">A</span><span class="opcao-texto">Fantasia vendida para manipular pessoas.</span></label>
+          <label class="opcao"><input type="radio" name="q9" value="1"><span class="opcao-letra">B</span><span class="opcao-texto">Sou o único herói de verdade.</span></label>
+          <label class="opcao"><input type="radio" name="q9" value="2"><span class="opcao-letra">C</span><span class="opcao-texto">Alguns ainda tentam fazer o bem.</span></label>
+        </div>
+      </div>
+
+      <br><br><br><br><br><br><br><br>
+
+      <div class="cartao-pergunta">
+        <p class="categoria-pergunta">Final</p>
+        <div class="corpo-pergunta">
+          <p class="texto-pergunta">No final de tudo, o que você quer?</p>
+          <span class="numero-pergunta">10</span>
+        </div>
+        <div class="grade-opcoes">
+          <label class="opcao"><input type="radio" name="q10" value="0"><span class="opcao-letra">A</span><span class="opcao-texto">Que o mundo seja melhor.</span></label>
+          <label class="opcao"><input type="radio" name="q10" value="1"><span class="opcao-letra">B</span><span class="opcao-texto">Ser intocável para sempre.</span></label>
+          <label class="opcao"><input type="radio" name="q10" value="2"><span class="opcao-letra">C</span><span class="opcao-texto">Que a pessoa certa pague por tudo.</span></label>
+        </div>
+      </div>
+
+      <br><br><br><br><br><br><br><br>
+
+      <center><button type="button" id="btnResultado" class="btn-avancar">Ver Resultado</button></center>
+
+    </form>
+
+  </main>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resultado — Vought International</title>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800;900&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="resultado.css" />
+</head>
+
+<body>
+
+  <div class="barra-topo"></div>
+
+  <header>
+    
+    <div class="logo">
+      <svg class="logo-icone" viewBox="0 0 42 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <polygon points="21,34 0,0 8,0 21,22 34,0 42,0" fill="#D4A017"/>
+        <polygon points="21,20 14,8 28,8" fill="#000"/>
+      </svg>
+      <span class="logo-texto">Vought International</span>
+    </div>
+
+  </header>
+
+  <main>
+
+    <div class="bloco-titulo">
+      <h1>Qual <span class="destaque">Supe</span> Você Seria?</h1>
+    </div>
+
+    <div class="secao-heroi">
+      <div class="moldura-avatar">
+        <div class="avatar-substituto">
+          <img id="heroImagem" src="" alt="Personagem" height="110">
+        </div>
+      </div>
+      <p class="classe-heroi"></p>
+      <h2 class="nome-heroi"></h2>
+      <p class="identidade-heroi"></p>
+    </div>
+
+    <div class="cartao-resultado">
+
+      <div class="linha-estatisticas">
+        <div class="item-estatistica">
+          <div class="valor-estatistica">—</div>
+          <div class="rotulo-estatistica">Força</div>
+          <div class="divisor-estatistica"></div>
+        </div>
+        <div class="item-estatistica">
+          <div class="valor-estatistica">—</div>
+          <div class="rotulo-estatistica">Carisma</div>
+          <div class="divisor-estatistica"></div>
+        </div>
+        <div class="item-estatistica">
+          <div class="valor-estatistica">—</div>
+          <div class="rotulo-estatistica">Instab.</div>
+          <div class="divisor-estatistica"></div>
+        </div>
+        <div class="item-estatistica">
+          <div class="valor-estatistica">—</div>
+          <div class="rotulo-estatistica">Pontuação</div>
+          <div class="divisor-estatistica"></div>
+        </div>
+      </div>
+
+      <div class="grade-info">
+        <div class="item-info">
+          <div class="rotulo-info">Facção</div>
+          <div class="valor-info" id="infoFaccao">—</div>
+        </div>
+        <div class="item-info">
+          <div class="rotulo-info">Patrocinador</div>
+          <div class="valor-info">Vought International</div>
+        </div>
+        <div class="item-info">
+          <div class="rotulo-info">Poder Primário</div>
+          <div class="valor-info" id="infoPoder">—</div>
+        </div>
+        <div class="item-info">
+          <div class="rotulo-info">Fraqueza</div>
+          <div class="valor-info" id="infoFraqueza">—</div>
+        </div>
+      </div>
+
+      <div class="secao-dossie">
+        <div class="rotulo-dossie">Dossiê Psicológico</div>
+        <p class="texto-dossie"></p>
+      </div>
+
+      <div class="linha-poderes"></div>
+
+      <div class="linha-ameaca">
+        <span class="rotulo-ameaca">Nível de Ameaça</span>
+
+        <div class="trilha-ameaca">
+          <div class="segmento-ameaca"></div>
+          <div class="segmento-ameaca"></div>
+          <div class="segmento-ameaca"></div>
+          <div class="segmento-ameaca"></div>
+          <div class="segmento-ameaca"></div>
+          <div class="segmento-ameaca"></div>
+          <div class="segmento-ameaca"></div>
+          <div class="segmento-ameaca perigo"></div>
+          <div class="segmento-ameaca perigo"></div>
+          <div class="segmento-ameaca perigo"></div>
+        </div>
+
+        <span class="rotulo-fim-ameaca">Extinção</span>
+      </div>
+
+      <button class="btn-tentar-novamente">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="1 4 1 10 7 10"></polyline>
+          <path d="M3.51 15a9 9 0 1 0 .49-3.45"></path>
+        </svg>
+        Refazer Avaliação
+      </button>
+
+    </div>
+
+  </main>
+
+  <script src="script_resultado.js"></script>
+
+</body>
+
+</html>
